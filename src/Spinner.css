@@ -1,0 +1,16 @@
+.spinner-item {
+  transition: all 0.3s ease-in-out;
+}
+
+.spinner-item.glow {
+  box-shadow: 0 0 20px 5px gold;
+  border: 2px solid gold;
+  background-color: #333;
+  transform: scale(1.05);
+}
+
+@media (max-width: 640px) {
+  .spinner-item {
+    width: 70vw !important;
+  }
+}
